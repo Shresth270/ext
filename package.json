@@ -1,0 +1,12 @@
+{
+  "name": "job-maxxxing",
+  "private": true,
+  "description": "Run from this folder: npm run setup (once), then npm run dev. The Chrome extension is in extension/ (load extension/dist in Chrome).",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "node scripts/dev.js",
+    "test": "npm --prefix backend test",
+    "build:extension": "npm --prefix extension run build",
+    "test:extension": "npm --prefix extension test"
+  }
+}

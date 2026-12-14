@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Job Maxxxing",
+  "short_name": "Job Maxxxing",
+  "version": "1.0.0",
+  "description": "Fills job application forms from your profile and remembered answers. You review and press Submit.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "storage", "unlimitedStorage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Job Maxxxing",
+    "default_popup": "popup/popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "options_ui": { "page": "options/options.html", "open_in_tab": true },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "commands": {
+    "start-automation": { "suggested_key": { "default": "Alt+Shift+F" }, "description": "Start automation on this page" },
+    "store-memory": { "suggested_key": { "default": "Alt+Shift+S" }, "description": "Store new field values to memory" }
+  }
+}

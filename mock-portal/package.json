@@ -1,0 +1,9 @@
+{
+  "name": "job-maxxxing-mock-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local, controlled career portal that copies the layout of the IndiGo (SuccessFactors) registration and application forms. Used for tests and demos so automation never runs against a real company site while developing.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "multer": "^2.0.0" }
+}

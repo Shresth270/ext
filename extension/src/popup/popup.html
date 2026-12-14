@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Job Maxxxing</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="22" height="22">
+    <div class="brand">Job Maxxxing</div>
+    <button id="openProfile" class="link" type="button">Profile</button>
+  </header>
+  <main>
+    <div class="site"><span id="site">This page</span><span id="company" class="muted"></span></div>
+    <div id="noProfile" class="card warn" hidden>
+      Add your profile first — the bot fills forms from it.
+      <button id="setup" class="btn small" type="button">Open profile</button>
+    </div>
+    <button id="start" class="btn primary" type="button">Start automation</button>
+    <button id="store" class="btn" type="button">Store new field values to memory</button>
+    <div id="result" class="result" hidden>
+      <div class="counts">
+        <div><span class="dot bot"></span><b id="cFilled">0</b> filled</div>
+        <div><span class="dot req"></span><b id="cRequired">0</b> required, empty</div>
+        <div><span class="dot user"></span><b id="cUser">0</b> by you</div>
+        <div><span class="dot opt"></span><b id="cOptional">0</b> optional, empty</div>
+      </div>
+    </div>
+    <div id="msg" class="msg" hidden></div>
+    <p class="hint">Fill the <span class="t-req">red</span> and <span class="t-opt">yellow</span> fields on the page, press Store, then review and press the site's Submit button yourself.</p>
+  </main>
+  <footer>
+    <button id="openMemory" class="link" type="button">Memory: <span id="memCount">0</span> answers</button>
+    <span class="muted">Alt+Shift+F to start</span>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

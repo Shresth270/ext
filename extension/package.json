@@ -1,0 +1,14 @@
+{
+  "name": "job-maxxxing-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Job Maxxxing as a Chrome extension: fills job application forms from your profile and memory; you review and press Submit.",
+  "scripts": {
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "test": "node build.mjs && node --test --test-concurrency=1 tests/engine.test.cjs tests/extension.e2e.test.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  }
+}

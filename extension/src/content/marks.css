@@ -1,0 +1,27 @@
+/* Field marks added by Job Maxxxing (inserted only after you press Start automation). */
+[data-jm-mark="req"] {
+  outline: 2px solid #e5484d !important;
+  outline-offset: 2px !important;
+  background-color: rgba(229, 72, 77, 0.07) !important;
+}
+[data-jm-mark="opt"] {
+  outline: 2px solid #f5b400 !important;
+  outline-offset: 2px !important;
+  background-color: rgba(245, 180, 0, 0.1) !important;
+}
+[data-jm-mark="bot"] {
+  outline: 1px solid rgba(48, 164, 108, 0.8) !important;
+  outline-offset: 1px !important;
+}
+[data-jm-mark="user"],
+[data-jm-mark="saved"] {
+  outline: 2px solid #3b82f6 !important;
+  outline-offset: 2px !important;
+}
+[data-jm-mark="saved"] {
+  background-color: rgba(59, 130, 246, 0.06) !important;
+}
+[data-jm-focus] {
+  box-shadow: 0 0 0 5px rgba(37, 99, 235, 0.35) !important;
+  transition: box-shadow 0.2s ease !important;
+}

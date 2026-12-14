@@ -1,0 +1,16 @@
+module.exports = {
+  User: require('./User'),
+  ProfessionalProfile: require('./ProfessionalProfile'),
+  Resume: require('./Resume'),
+  ResumeAnalysis: require('./ResumeAnalysis'),
+  CompanyAccount: require('./CompanyAccount'),
+  Application: require('./Application'),
+  ApplicationField: require('./ApplicationField'),
+  BrowserSession: require('./BrowserSession'),
+  AutomationRun: require('./AutomationRun'),
+  HumanAction: require('./HumanAction'),
+  EmailConnection: require('./EmailConnection'),
+  Notification: require('./Notification'),
+  JobOpportunity: require('./JobOpportunity'),
+  LearnedAnswer: require('./LearnedAnswer'),
+};

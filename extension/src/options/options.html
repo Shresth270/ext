@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Maxxxing — Profile</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <img src="../icons/icon48.png" alt="" width="28" height="28">
+      <div class="brand">Job Maxxxing</div>
+      <nav>
+        <a href="#profile">Profile</a><a href="#documents">Documents</a><a href="#settings">Settings</a><a href="#memory">Memory</a><a href="#backup">Backup</a>
+      </nav>
+      <div id="saveState" class="save-state">All changes saved</div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="profile">
+      <h1>Your profile</h1>
+      <p class="lede">The bot fills application forms from this. Leave anything blank that you don't want filled — those fields get marked on the page for you. Everything stays in this browser.</p>
+      <div id="profileForm"></div>
+    </section>
+
+    <section id="documents">
+      <h2>Documents</h2>
+      <p class="lede">Attached automatically to resume / cover-letter upload fields.</p>
+      <div class="grid2">
+        <div class="doc" data-doc="resume">
+          <div class="doc-title">Resume / CV</div>
+          <div class="doc-file muted" data-name>No file yet</div>
+          <label class="btn">Choose file<input type="file" accept=".pdf,.doc,.docx,.rtf,.txt" hidden></label>
+          <button class="link danger" data-remove type="button" hidden>Remove</button>
+        </div>
+        <div class="doc" data-doc="coverLetter">
+          <div class="doc-title">Cover letter (optional)</div>
+          <div class="doc-file muted" data-name>No file yet</div>
+          <label class="btn">Choose file<input type="file" accept=".pdf,.doc,.docx,.rtf,.txt" hidden></label>
+          <button class="link danger" data-remove type="button" hidden>Remove</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="settings">
+      <h2>Settings</h2>
+      <label class="check"><input type="checkbox" id="setSensitive"> <span><b>Fill sensitive details automatically</b><br><span class="muted">Date of birth, gender, marital status, nationality, disability details, name as per Aadhaar, salary and CTC — straight from your profile, without asking.</span></span></label>
+      <label class="check"><input type="checkbox" id="setMarkFilled"> <span><b>Outline fields the bot filled</b> <span class="muted">(thin green line, so you can review them)</span></span></label>
+      <div class="field inline">
+        <label for="setRelatives">Relatives working at the company</label>
+        <select id="setRelatives">
+          <option value="no">I have none — answer “No” / “NA”</option>
+          <option value="ask">Leave those questions for me</option>
+        </select>
+      </div>
+      <p class="muted">The bot never presses Submit and never ticks declarations, consent or terms boxes — those stay marked for you.</p>
+    </section>
+
+    <section id="memory">
+      <h2>Memory <span class="pill" id="memTotal">0</span></h2>
+      <p class="lede">Answers you stored from application pages. They fill the same or similar questions on later forms. Edit or delete any of them here.</p>
+      <div class="mem-tools"><input id="memSearch" type="search" placeholder="Search questions or answers"><button id="memClear" class="link danger" type="button">Delete all</button></div>
+      <table class="mem">
+        <thead><tr><th>Question</th><th>Your answer</th><th>Where</th><th>Used</th><th></th></tr></thead>
+        <tbody id="memRows"></tbody>
+      </table>
+      <p id="memEmpty" class="muted">Nothing stored yet. On a form, fill the red / yellow fields and press “Store new field values to memory”.</p>
+    </section>
+
+    <section id="backup">
+      <h2>Backup</h2>
+      <p class="lede">Move your profile and memory to another computer, or keep a copy.</p>
+      <label class="check"><input type="checkbox" id="exportDocs"> <span>Include resume and cover letter in the export</span></label>
+      <div class="row">
+        <button id="export" class="btn" type="button">Export to a file</button>
+        <label class="btn">Import from a file<input id="import" type="file" accept="application/json,.json" hidden></label>
+      </div>
+      <p id="backupMsg" class="muted"></p>
+    </section>
+  </main>
+  <script src="options.js"></script>
+</body>
+</html>

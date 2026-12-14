@@ -1,0 +1,40 @@
+body { font-family: Arial, Helvetica, sans-serif; margin: 0; color: #222; background: #fff; }
+.topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 24px; background: #101130; color: #fff; }
+.topbar a { color: #9fd3ff; margin-left: 12px; }
+.topbar small { color: #f8c35b; }
+main { max-width: 1180px; margin: 0 auto; padding: 16px 24px 80px; }
+main.narrow { max-width: 520px; }
+.sf-title { font-family: 'Trebuchet MS', sans-serif; font-size: 34px; }
+.sf-table td { padding: 6px 8px; vertical-align: top; }
+.sf-table td.label { text-align: right; white-space: nowrap; padding-top: 12px; }
+.sf-table input[type=email], .sf-table input[type=password], .sf-table input[type=tel], .sf-table input:not([type]) { width: 460px; padding: 10px; border: 1px solid #888; }
+.pw-rules { background: #d9edf7; border: 1px solid #bce8f1; color: #31708f; border-radius: 4px; width: 340px; padding: 4px 8px; margin-top: 8px; font-size: 14px; }
+.req { color: #d00; }
+.btn, button.btn { background: #3fb6ee; border: 0; padding: 12px 20px; font-weight: bold; cursor: pointer; text-decoration: none; color: #111; display: inline-block; }
+.alert { padding: 10px 14px; background: #fff3cd; border: 1px solid #f0c36d; margin: 12px 0; }
+.alert.error { background: #fde2e1; border-color: #e99; }
+.error { color: #b00; font-size: 13px; margin-top: 4px; }
+.small { font-size: 13px; color: #444; }
+.dialog { position: fixed; top: 20%; left: 50%; transform: translateX(-50%); background: #fff; border: 1px solid #888; padding: 20px; width: 460px; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+.sf-section { margin: 18px 0; }
+.sf-bar { background: #42b6f0; color: #111; font-weight: normal; font-size: 20px; padding: 18px 24px; margin: 0; }
+.sf-bar .toggle { background: none; border: 0; font-size: 18px; cursor: pointer; }
+.sf-section.collapsed .sf-body { display: none; }
+.sf-body { padding: 8px 24px; }
+.sf-sub { background: #0279c3; color: #fff; font-size: 15px; font-weight: normal; padding: 3px 6px; margin: 18px 0 10px; }
+.sf-sub2 { font-size: 15px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 40px; }
+.field label { display: block; font-weight: bold; font-size: 14px; color: #555; margin-bottom: 6px; }
+.field input[type=checkbox] + label { display: inline; }
+.field input:not([type=checkbox]):not([type=radio]):not([type=file]), .field select, .field textarea { width: 260px; padding: 10px; border: 1px solid #888; font-size: 15px; }
+.tiles { display: flex; gap: 120px; }
+.tile-box { width: 186px; height: 120px; background: #f7f7f7; border: 1px solid #ddd; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding-top: 24px; font-weight: bold; color: #555; }
+.tile-box .pick { width: 100%; background: #e5e5e5; border: 0; font-size: 22px; cursor: pointer; }
+.vh { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.note { margin: 8px 0 16px; }
+button.add, button.remove { background: none; border: 0; color: #666; font-size: 17px; cursor: pointer; margin-top: 10px; }
+.block { border-bottom: 1px solid #ddd; padding-bottom: 10px; margin-bottom: 10px; }
+.declaration { line-height: 1.5; }
+.submit-row { margin-top: 30px; }
+.expand-links { text-align: right; }
+.expand-links button { background: none; border: 0; cursor: pointer; font-size: 15px; }
